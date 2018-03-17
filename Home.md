@@ -1,0 +1,12 @@
+# Welcome to the TellMeMore wiki!
+
+[Tell Me More: Google doc](https://docs.google.com/document/d/1uVYycMJRnJkG8tZy1-9yenoQVoua6W89a2rc9ql7oUE/edit?usp=sharing) 
+Tell Me More: PDF
+
+Tell Me More:
+Student Stories & Nonfiction
+by Juanita Weber-Shirk
+
+Drawings
+by Chihiro Sakai & Tomomi Motomiya
+
