@@ -13,3 +13,4 @@
 
 # The 15 Color Vowels
 [The 15 Color Vowels:  Google doc](https://docs.google.com/document/d/19SC9KRWSA19fBjjhlTDv1idFFIEE9CpNw_7rwbkeiMo/edit?usp=sharing)
+[The 15 Color Vowels:  PDF](https://github.com/juanitaws/TellMeMore/raw/master/The%2015%20Color%20Vowels.pdf)
